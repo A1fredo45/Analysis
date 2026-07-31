@@ -1,0 +1,852 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../Static%20Analysis%20Options/">
+      
+      
+        <link rel="next" href="../TEAMATE%20Analysis/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>Static Analysis Panel Options - My Docs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#static-analysis-panel-options" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="My Docs" class="md-header__button md-logo" aria-label="My Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            My Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Static Analysis Panel Options
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="My Docs" class="md-nav__button md-logo" aria-label="My Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    My Docs
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Analysis%20Reports/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Analysis Reports
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Analysis%20and%20Reports%20Basics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Analysis and Reports Basics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Design%20Validation%20By%20Using%20DFT%20FEEDBACK/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design Validation By Using DFT FEEDBACK
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Diagnostic%20Tree/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Diagnostic Tree
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Exporting%20Diagnostic%20Strategy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Exporting Diagnostic Strategy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FMECA%20Reports/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FMECA Reports
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Feedback%20Loop%20Analysis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Feedback Loop Analysis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Inherent%20System%20Testability%20Analysis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inherent System Testability Analysis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Multi-Fault%20Analysis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Multi-Fault Analysis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Reliability%20Analysis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reliability Analysis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Static%20Analysis%20Options/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Static Analysis Options
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Static Analysis Panel Options
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../TEAMATE%20Analysis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TEAMATE Analysis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../TEAMS-RT%20Analysis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TEAMS-RT Analysis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Testability%20Analysis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Testability Analysis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Testability%20Figures%20of%20Merit%20%28TFOM%29%20Summary%20Report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Testability Figures of Merit (TFOM) Summary Report
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Testability%20Panel%20Options/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Testability Panel Options
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="static-analysis-panel-options">Static Analysis Panel Options</h1>
+<p>To run a Static Analysis on a model, click on the Analysis pull-down menu and select Static Analysis.  The Static Analysis Options panel opens.</p>
+<p><img alt="Figure 3.1.4a" src="314a.jpg" /></p>
+<p>Figure 3.1.4a: System Options in the Static Testability Analysis Panel</p>
+<p>System (Basic) Options:</p>
+<p><img alt="Figure 3.1.4b" src="314b.jpg" /></p>
+<p>Figure 3.1.4b: Basic properties section of the static analysis properties panel</p>
+<p>TEAMS offers a variety of static testability analysis options for the designer to explore.</p>
+<p>These include:</p>
+<p>• Specify the submodule of the system for which the analysis is to be performed in the Analysis For field.  The default is the entire system.  </p>
+<p>• To allow for failures outside the submodule to be included in the analysis, select Global from the Failure Source option.  The default is Global.  With the global dependency option, the failure rates of modules outside of the system are set to zero (but their effects on tests, and, hence, the D-matrix are considered).  </p>
+<p>• The Isolate To field allows the static analysis to be performed to the various levels and module labels of system hierarchy.  The available options include:</p>
+<ul>
+<li>If fault isolation to the lowest level of system hierarchy is desired, select Failure modes in the Isolate To field.</li>
+<li>In order to isolate faults to level 'x' in an n-level system hierarchy, select Modules at Level from the Isolate To field and choose the desired level (from 1 to ' n').  Test-points from all levels will still be used.</li>
+<li>To restrict tests to the level of isolation only, check the Accessible Tests field.</li>
+<li>To isolate to modules with a specified label (e.g. Component, SRU, LRU, Subsystem, ... ), select the Modules at Label option from the Isolate To field and select the desired label from the Label field.  </li>
+</ul>
+<p>• In order to perform Static Testability Analysis using tests up to a specified level, select MAX. LEVEL (e.g. maximum test level 0,1,2, … ).  This is very useful in ascertaining the on-board, flight-line and depot level diagnostic capability of a system.  </p>
+<p>• In order to perform Static Testability Analysis using tests of a specified label, select the Use Labels option.  This is also very useful in ascertaining the on-board, pilot observable and flight-line diagnostic capability of a system.  </p>
+<p>The ability to perform the static testability analysis of the entire  system or any subsystem of the system using all the tests and failure sources in the system (global dependencies) or only the tests and failure sources within the subsystem (local dependencies) is a very useful feature in system  integration studies.</p>
+<p><img alt="Figure 3.1.4c" src="314c.jpg" /></p>
+<p>Figure  3.1.4c: I/O Port Data in the Static Testability Analysis Panel</p>
+<p>I/O Ports:</p>
+<p>TEAMS provides the following two What If options by clicking on the I/O Ports tab.  This allows you to select the input ports as potential failure sources and output ports as potential test points (see Figure 3.1.4c):</p>
+<p>• To analyze with the assumption that system inputs are potential failure sources, select Use system inputs as failure sources.  This allows a user to enter the following five parameters:</p>
+<ul>
+<li>The MTTFs of input failure sources</li>
+<li>Repair time</li>
+<li>Repair cost</li>
+</ul>
+<p>This a useful feature in system integration studies.  </p>
+<p>• To analyze with the assumption that the output ports at any desired level are observable, select Use output ports as test points.  This allows you to enter the following three parameters:</p>
+<ul>
+<li>Desired levels of output ports (In an ' n' level hierarchical system, 0 corresponds to the uppermost level and ' n' to the lowest level.  If a level 'a' is specified, all test-points from level 0 to level 'a' (inclusive) are considered in the analysis.)</li>
+<li>Test-point usage cost</li>
+<li>Test-point usage time</li>
+</ul>
+<p>The ability to automatically introduce test points at the outputs of modules to any desired level of the system hierarchy with a single click of a button and interactively perform static testability analysis is a very useful feature for DFT studies.</p>
+<p>System Modes:</p>
+<p>TEAMS allows the user to restrict the analysis to specific system modes.  This is a very useful feature in system integration studies.  For example, consider a radio with a built-in cd player, FM tuner, powered by either an AC outlet or batteries.  If we modeled this radio in TEAMS we would a switch to connect the cd player with the FM tuner because only one would be able to operate at any time.  We would do the same with the AC outlet and batteries.  In normal operation, lets say we use our cd player and the AC outlet therefore this could be one mode.  Another mode would be in case a storm hits and cuts off the power.  The radio would use the batteries for power and instead of using the cd player we will be using the tuner listening for any weather warnings.  This could be the weather mode for our radio and TEAMS allows for both modes to be tested separately.</p>
+<p><img alt="Figure 3.1.4d" src="314d.jpg" /></p>
+<p>Figure 3.1.4d: System Modes and Technologies panel  in the Static Analysis Panel</p>
+<p>This functionality works as follows:</p>
+<p>• To specify the system mode:</p>
+<p>1. Click the System Modes tab.</p>
+<p>2. Check the System Modes and Technologies box.</p>
+<p>3. Select the desired modes from the list.</p>
+<p><img alt="Figure 3.1.4e" src="314e.jpg" /></p>
+<p>Figure 3.1.4e: System Modes edit box</p>
+<p>•  To add or edit system modes:</p>
+<p>1. Click the Edit button.</p>
+<p>2. Type the name of the new system mode or pick from the drop-down lists to change already existing system modes.</p>
+<p>3. Choose the states associated with the system mode.</p>
+<p>4. Click Add to create the new system mode, or Change to edit the existing mode.</p>
+<p>•  The switches have memory check box controls the position of switches that are not included in the current system mode.</p>
+<p>Technology:</p>
+<p>TEAMS-Designer allows the user to restrict the analysis to modules of a specified technology label (see Figure 3.1.4f).  This is a very useful feature in system integration studies and in ascertaining the contribution of various technology components (e.g. electrical, mechanical) to system testability.  </p>
+<p>This functionality works as follows:</p>
+<p>• To restrict isolation to modules of a certain technology type, under the System Modes and Technology tab, check the Use Technologies box, and select the desired technologies from the list.  </p>
+<p><img alt="Figure 3.1.4f" src="314f.jpg" /></p>
+<p>Figure 3.1.4f: Technology Label Data in the Static Analysis Panel</p>
+<p>Static Analysis Options:</p>
+<p>As discussed earlier, TEAMS-Designer allows the following three types of static testability analysis options (see Figure 3.1.4g):</p>
+<p>• Inherent Testability (Single Fault) options determine undetected faults, ambiguity groups and redundant tests.  </p>
+<p>• Multi-fault Analysis identifies hidden failures and masking false failures.  </p>
+<p>• Feedback Loop Analysis identifies gross feedback loops, and suggests buffer locations to break the feedback loops.  Gross feedback loops are the strongly connected components of the system graph.  </p>
+<p><img alt="Figure 3.1.4g" src="314g.jpg" /></p>
+<p>Figure  3.1.4g: Analysis Options in the Static Analysis Panel</p>
+<p>Once a system is described in terms of a directed graph model, we need to ascertain which of the failure sources are observable from each of the test points and the output ports.  This process enables us to compute the dependency matrix (Fault Dictionary, Reachability Matrix), D = [ dij], consisting of the failure sources and the no-fault condition as row indices and the tests as column indices (the row index of no-fault condition is assumed to be 0 and the corresponding row will always have zero elements).  When a system has m failure sources and n tests, the dependency matrix D is of dimension (m+1) x n.  The fault dictionary provides a variety of useful testability measures.  </p>
+<p>Single-fault options</p>
+<p>• Undetected faults are a set of failure sources in the system that cannot be detected using the available tests.  They correspond to the null (zero) rows of the fault dictionary matrix.  See Figure 3.1.4h for the generated report.  </p>
+<p><img alt="Figure 3.1.4h" src="314h.jpg" /></p>
+<p>Figure  3.1.4h: Undetected faults report</p>
+<p>Note that since the row corresponding to All_Systems_GO has zero elements, it is always an undetected state.  However, the fault detection measures are computed only for the failure states.  The fault detection measures are printed as part of TFOMs summary report (see Figure 3.3a).</p>
+<p>• Redundant tests are tests that have the same detection signature, i.e. they detect the same set of failure sources.  They correspond to identical columns of the fault dictionary matrix.  If k columns are identical, then (k-1) tests are redundant.  See Figure 3.1.4i for the generated report.  </p>
+<p><img alt="Figure 3.1.4i" src="314i.jpg" /></p>
+<p>Figure  3.1.4i: Redundant tests report</p>
+<p>• Ambiguity group is a set of failure sources that have the same observability signature, i.e. are detected by the same set of tests.  An ambiguity group (or set) corresponds to identical rows in the dictionary matrix.  A system may have none, one, or more than one ambiguity group (see Figure 3.1.4j).  TEAMS-Designer allows for the identification of ambiguity groups when failure sources are isolated to any user selectable level of the system hierarchy.  </p>
+<p><img alt="Figure 3.1.4j" src="314j.jpg" /></p>
+<p>Figure  3.1.4j: Ambiguity Group report</p>
+<p>Feedback loop Analysis:</p>
+<p>A system is said to have feedback loops in the sense of diagnosability, whenever there is a circular flow of diagnostic information feeding back onto itself.  In order to illustrate this concept, suppose that we have three tests t1, t2 and t3, and three failure sources s1, s2 and s3.  Further, suppose that t1 depends on s1 and t3, t2 depends on s2 and t1, and t3 depends on s3 and t2.  That is, each of these tests depends on the other two tests, and on all the failure sources.  If any of s1, s2 or s3 fails, the same failure signatures will result.  Consequently, the three failure sources are ambiguous (indistinguishable).  </p>
+<p>This type of circular dependency results when there are paths in the system through which diagnostic information can feedback to the source.  When the system is modeled as a directed graph in the failure space consisting of failure sources and test points as the nodes and the links denoting the diagnostic information flow, these feedback loops appear as cycles.  Unless the cycles are broken (by placing buffers that block the feedback of diagnostic information), additional tests will not improve system testability.  Hence, it is imperative that the system feedback loops be identified to improve its testability (e.g. by breaking loops or repackaging).  </p>
+<p>TEAMS performs two forms of feedback loop analysis:</p>
+<p>• It finds gross feedback loops (or the so-called strongly connected components of the directed graph); and</p>
+<p>• Suggests the location of switches to break gross feedback loops.  </p>
+<p>The gross feedback loop report is shown in Figure 2-11.  The minimal arc sets to be removed to break all loops is presented in Figure 3.1.4k.  </p>
+<p>A real system can have upwards of 100,000 elementary cycles in some strongly connected components (or gross feedback loops).  In order to minimize user response time and storage needed to store the elementary cycles, TEAMS-Designer feedback analysis is based on gross feedback loops only.</p>
+<p><img alt="Figure 3.1.4k" src="314k.jpg" /></p>
+<p>Figure 3.1.4k: Gross Feedback Loops report</p>
+<p><img alt="Figure 3.1.4l" src="314l.jpg" /></p>
+<p>Figure 3.1.4l: Feedback loop breakage recommendations report</p>
+<p>Hidden and Masking False Failures</p>
+<p>The basic assumption made by the existing testability analysis algorithms is the presence of at most one fault in the system.  This assumption may not hold for large systems involved in a prolonged mission with no opportunity for repair during the mission.  Hence, we need to analyze a system for potential hidden failures, i.e. situations where the isolation of a failure by a single-fault strategy masks the failures of one or more of the other components.  The hidden failure analysis is especially important when one of the masked faults happens to be the root-cause (common mode) failure, which causes other faults in the system.  Since the root-cause failure is masked, it will never be repaired, resulting in repeated system failure, despite periodic maintenance.  Another important problem in analyzing multiple failures is the potential for masking false failures.  A masking false failure occurs when the symptoms of two or more failures add up to mimic the failure of an unrelated element.  Repairing the implicated fault is obviously of no use in this case.  Hence, analyzing a system for hidden faults and masking false failures would help the maintenance technician to pin point the true failure sources when repairing a system in the presence of multiple failures, since the diagnosis based on a single fault assumption does not restore the system to an operational state.  </p>
+<p>In contrast, the problem of enumerating the masking false failure sets for a given fault is computationally expensive (exponential in the number of failure sources and the number of tests).  Clearly, this is impractical for even moderate sized systems.  TEAMS-Designer provides an option to provide an upper bound on the size of each masking set to reduce the computational explosion problem.  In TEAMS-Designer, we have implemented a new approach for enumerating only the “irreducible subsets”.  We define an “irreducible set” as a set of rows of the D-matrix as those rows, which when logically OR-ed would produce the row corresponding to the fault under consideration and excluding any one of the rows in this set would produce a different row pattern.  This subset is irreducible in the sense that each member row of the set is indispensable for the set to qualify as a masking false failure set.  Enumerating these is enough, since every other masking false failure set is a superset of the irreducible subsets.  Figure 3.1.4m also lists the union of masking sets for the Lincoln model.  </p>
+<p><img alt="Figure 3.1.4m" src="314m.jpg" /></p>
+<p>Figure 3.1.4m: Abbreviated Hidden Faults and Masking Sets Report</p>
+<p>Click on OK to begin analysis  </p>
+<p>Clicking on OK closes the Static Analysis options panel and performs the desired analyses.  The progress of the computation may be viewed on the Message Panel.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>

@@ -1,0 +1,818 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../Testability%20Figures%20of%20Merit%20%28TFOM%29%20Summary%20Report/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>Testability Panel Options - My Docs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#testability-panel-options" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="My Docs" class="md-header__button md-logo" aria-label="My Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            My Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Testability Panel Options
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="My Docs" class="md-nav__button md-logo" aria-label="My Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    My Docs
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Analysis%20Reports/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Analysis Reports
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Analysis%20and%20Reports%20Basics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Analysis and Reports Basics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Design%20Validation%20By%20Using%20DFT%20FEEDBACK/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design Validation By Using DFT FEEDBACK
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Diagnostic%20Tree/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Diagnostic Tree
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Exporting%20Diagnostic%20Strategy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Exporting Diagnostic Strategy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FMECA%20Reports/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FMECA Reports
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Feedback%20Loop%20Analysis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Feedback Loop Analysis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Inherent%20System%20Testability%20Analysis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inherent System Testability Analysis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Multi-Fault%20Analysis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Multi-Fault Analysis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Reliability%20Analysis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reliability Analysis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Static%20Analysis%20Options/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Static Analysis Options
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Static%20Analysis%20Panel%20Options/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Static Analysis Panel Options
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../TEAMATE%20Analysis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TEAMATE Analysis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../TEAMS-RT%20Analysis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TEAMS-RT Analysis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Testability%20Analysis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Testability Analysis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Testability%20Figures%20of%20Merit%20%28TFOM%29%20Summary%20Report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Testability Figures of Merit (TFOM) Summary Report
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Testability Panel Options
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="testability-panel-options">Testability Panel Options</h1>
+<p>Once the model is created, click on the Analysis pull-down menu and select Testability Analysis.  A pop-up panel will appear.  Before the analysis is performed, a number of options can be set on the Testability Analysis pop-up panel.  The panel is divided into five sections.  </p>
+<p>Basic Options:</p>
+<p>TEAMS-Designer offers a variety of dynamic testability analysis options for the designer to explore (Figure 2-14).  These include:</p>
+<p>• Specify the submodule of the system for which the analysis is to be performed in the Analysis For field.  The default is the entire system.  </p>
+<p>• To allow for failures outside the submodule to be included in the analysis, select Global from Failure Source option (Global is the default).  With the global dependency option, the failure rates of modules outside of the system are set to zero (but their effects on tests, and, hence, on the D-matrix are considered).  The Isolate To section allows the user to customize the dynamic analysis to be performed to the various levels and module labels of system hierarchy.  The available options include:</p>
+<ul>
+<li>If fault isolation to the lowest level of system hierarchy is desired, select "Failure_mode" in the Isolate To section.  </li>
+<li>In order to isolate faults to level 'a' in an n-level system hierarchy, select Modules at level in the Isolate To section and choose the desired level from the level field.  Test points from all levels will still be used.  </li>
+<li>To isolate to modules with a specified label (e.g. Component, SRU, LRU, Subsystem, … ), select the Modules by label option from the Isolate To section and select the desired label from the Label field.  </li>
+</ul>
+<p>• In order to perform the analysis using tests within specific test levels, select "By Test Level" and enter the maximum and minimum test levels (e.g. maximum test level 0,1,2, …).  This is very useful in ascertaining the on-board, flight-line and depot level diagnostic capability of a system.  </p>
+<p>• The user can also specify test level name to isolate the faults using tests of specified labels (e.g. on-board and pilot observable.)  This option is useful in allocating testability among the various diagnostic components (e.g. embedded versus off-line) of a system.</p>
+<p>• To filter tests by a test method, select "By Test Method" and check any that apply.</p>
+<p>• To filter tests by user roles, select "By User Role" and select the minimum required user role.  Only test with equal or lower user role requirements will be used in the analysis.  </p>
+<p>Figure 3.2.1a: Basic Options of the Testability Analysis Panel</p>
+<p><img alt="Figure 3.2.1a" src="321a.jpg" />
+ </p>
+<p>I/O Port Options:</p>
+<p>TEAMS-Designer provides the following two What If options by clicking on the I/O Ports tab.  This allows you to select the input ports as potential failure sources and output ports as potential test-points (see Figure 3.2.1b):</p>
+<p>• To analyze with the assumption that system inputs are potential failure sources, select Use System Inputs as Failure Sources.  This allows the user to enter the following  five parameters:</p>
+<ul>
+<li>The MTTFs of input failure sources</li>
+<li>Repair time</li>
+<li>Repair cost</li>
+<li>Rectification cost</li>
+<li>Rectification time  </li>
+</ul>
+<p>This is a useful feature in system integration studies.  </p>
+<p>• To analyze with the assumption that the output ports at any desired level are observable, select Use output points as test points.  This allows you to enter the following three parameters:</p>
+<ul>
+<li>Desired levels of output ports (0 corresponds to the uppermost level and 'n' to the lowest level of an 'n' level hierarchical system.  )  If a level 'a' is specified, all test-points from level 0 to level 'a' (inclusive) are considered in the analysis;</li>
+<li>Test-point usage cost.</li>
+<li>Test-point usage time.  </li>
+</ul>
+<p>This option is one of the most useful during design for testability.  </p>
+<p>Figure 3.2.1b: I/O Port Options in the Testability Analysis Panel</p>
+<p><img alt="Figure 3.2.1b" src="321b.jpg" />
+ </p>
+<p>System Mode and Technologies Option:</p>
+<p>TEAMS-Designer allows the dynamic testability analysis to be performed in various system modes for a user-selected mode sequence (see Figure 3.2.1c).  </p>
+<p>This functionality works as follows:</p>
+<p>• To specify the system mode:</p>
+<p>1. Click the System Modes tab.</p>
+<p>2. Check the Use System Modes box.</p>
+<p>3. Select the desired modes from the list.</p>
+<p>•  To add or edit system modes:</p>
+<p>5. Click the Edit button.</p>
+<p>6. Type the name of the new system mode or pick from the drop-down lists to change already existing system modes.</p>
+<p>7. Choose the states associated with the system mode.</p>
+<p>8. Click Add to create the new system mode, or Change to edit the existing mode.</p>
+<p>To select the order in which system modes should be tested during diagnosis, click on Use system modes.  A System Modes list pops up.  Highlight the modes in the order to be tested.  </p>
+<p>TEAMS-Designer also allows the user to perform dynamic testability analysis of a system by restricting the analysis to modules of a specified technology label.  This is a very useful feature in system integration studies and in ascertaining the contribution of various technology components (e.g. electrical, mechanical, hydraulic and chemical) to system testability.  To restrict isolation to modules of a certain technology type, click on Technology and select the desired technologies from the list.  In order to use this option, you must assign technologies to the modules under the Advanced options in the module’s properties window.</p>
+<p>Figure 3.2.1c   System Mode Option in the Testability Analysis Panel</p>
+<p><img alt="Figure 3.2.1c" src="321c.jpg" /></p>
+<p>Refer to the Getting Started Section for more information on System Modes.</p>
+<p>Advanced Options:</p>
+<p>SYSTEM OK Confidence:  </p>
+<p>During diagnosis (especially during validation/acceptance testing), the system may be fault-free with non-zero probability.  This is specified via System Ok Prob.  Alternately, the System Uptime may be specified.  In the latter case, TEAMS-Designer automatically computes the probability that the system is good.  The System Ok Prob parameter may be used to tune the testing strategy to the user’s perception of the system’s status (good or bad).  If the System Ok Prob parameter is set to a high value (say 99%), the GO-path length of the diagnostic strategy will be minimized.  On the other hand, if System Ok parameter is low (say 1%), the strategy strives to isolate highly probable failure sources (i.e. those with lower mean-time-to-failure) first.  When TEAMS-Designer  is used to export TEAMATE files and/or TEAMATE employs TEAMS-Designer models for multiple fault diagnosis, the System Uptime parameter should be specified.</p>
+<p>Cost/Time:</p>
+<p>Optimization of the test strategy using a weighted combination of test time and cost, where the user can specify the weight associated with cost (w) and time (1-w), as well as cost per unit time, S (e.g. dollars per hour).  The weight on cost w is set by the user via a slider bar as a percentage (0-100%).  TEAMS-Designer normalizes the weights so that 0 ≤ w ≤ 1.  In addition, the user may specify cost per unit time (e.g. dollars per hour).  Placing the slider bar at 50% puts equal weight on regular cost and “cost from time” (time*cost per unit time).</p>
+<p>Test Assumptions:</p>
+<p>TEAMS-Designer allows tests to be imperfect.  The user can choose whether to allow missed detections and spurious detections (false alarms) by checking or un-checking the two boxes here.  The boxes are checked by default, meaning that all tests are perfect, that is, no missed detections (or Probability of Detection is unity for all tests), and no spurious detections (or false alarm Probability is zero for all tests). This allows the user to determine the impact of the imperfect nature of tests on the diagnostic strategy.  The probability of detection and probability of false alarm are entered for each test in the test point Properties panel.  The parameterization of a test by probability of detection and probability of false alarm provides a realistic modeling of a wide variety of test inferences.  For example, a positive asymmetric test is characterized by: Probability of Detection = 1- ε and Probability of False Alarm = 0, where ε is the machine precision (10-8 to 10-6); a negative asymmetric test is parameterized by Probability of Detection = 1 and probability of False Alarm = ε.  Since OR nodes denote the probability distribution of failure sources in the case of imperfect tests (rather than the ambiguity groups of the perfect test case), the size of the diagnostic tree is typically large.</p>
+<p>Figure 3.2.1d  Advanced Testability Options</p>
+<p><img alt="Figure 3.2.1d" src="321d.jpg" />
+ </p>
+<p>Click on OK to begin analysis  </p>
+<p>Clicking on OK closes the Testability Analysis panel and performs the desired analysis.  The progress of analysis may be viewed on the Message Panel.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>
